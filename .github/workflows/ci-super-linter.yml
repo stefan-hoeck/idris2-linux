@@ -12,6 +12,8 @@ on:
       - main
       - master
 
+permissions: read-all
+
 jobs:
   build:
     name: Lint Code Base
