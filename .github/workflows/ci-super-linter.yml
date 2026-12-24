@@ -12,7 +12,8 @@ on:
       - main
       - master
 
-permissions: {}
+permissions:
+  statuses: write
 
 jobs:
   build:
