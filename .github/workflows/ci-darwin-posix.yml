@@ -36,7 +36,7 @@ jobs:
             extra-substituters = https://gh-nix-idris2-packages.cachix.org
           nix_path: nixpkgs=channel:nixos-unstable
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Build lib
         run: |
           nix-build --expr '
